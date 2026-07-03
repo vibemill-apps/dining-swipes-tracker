@@ -54,3 +54,4 @@ export const mealPlanData: MealPlanData = {
     { date: "Mar 28", swipesUsed: 1, diningDollarsSpent: 6.00, swipesRemaining: 103, diningDollarsRemaining: 378.25 },
   ]
 };
+// good enough
