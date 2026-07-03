@@ -7,7 +7,7 @@ import { formatDate } from "../lib/utils";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white dark:bg-gray-900 px-4 py-8">
+    <main className="min-h-screen bg-white dark:bg-gray-800 px-4 py-8">
       <div className="max-w-4xl mx-auto">
         {/* Title and caption */}
         <div className="mb-2">
